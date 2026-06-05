@@ -1,0 +1,192 @@
+#+title: Time log
+#+MACRO: project (eval (project-name (project-current)))
+#+MACRO: kbd @@html:<kbd>$1</kbd>@@
+#+MACRO: var @@html:<var>$1</var>@@
+# #+MACRO: var  /=$1=/
+#+MACRO: code ~$1~
+#+MACRO: env  _=$1=_
+#+MACRO: path =$1=
+#+MACRO: cmd  ~$1~
+#+MACRO: term *$1*
+#+MACRO: foo foo bar dog walk
+* Intro
+
+This is a log of the time and steps taken while working on the
+{{{project}}}.  I can't say what the result as far as readability will
+be.
+
+* Keyboard Shortcuts
+Here are some keyboard shortcuts that are specific to Org mode and
+perhaps to additional Emacs functions added in.
+
+- {{{kbd(C-c)}}} {{{kbd(C-x)}}} {{{kbd(C-i)}}} :: org-clock-in
+- {{{kbd(C-c)}}} {{{kbd(C-x)}}} {{{kbd(C-o)}}} :: org-clock-out
+- {{{kbd(C-c)}}} {{{kbd(C-c)}}}                :: org-evaluate-time-range
+
+There are currently 6 emphasis styles in Org mode:
+- * :: *a bold object*
+- / :: /an italic object/
+- _ :: _an underline object_
+- = :: =a verbatim object=
+- ~ :: ~a code object~
+- + :: +a strike-through object+
+
+
+
+xxx†xxx
+Currently I have these macros defined to help me be more consistent
+with the formatting.
+
+Test of macro:           {{{foo}}} \\
+Test of bold macro:     *{{{foo}}}* \\
+Test of code macro:     ~{{{foo}}}~ \\
+Test of verbatim macro: ={{{foo}}}=
+
+Items:
+Not used here
+- inline code          :: code      - {{{code(for_bar = 12)}}}
+- variables            :: var       - {{{var(foo_dog)}}}
+- Environment strings  :: env       - {{{env(HOME)}}} and {{{env(HOME=/Users/pedz)}}}
+- file names and paths :: path      - {{{path(/some/path)}}} or {{{path(filename)}}}
+
+Things used or wanted:
+- Technical term       :: term      - {{{term(term)}}}
+- Shell Commands       :: cmd       - {{{cmd(grep foo dog)}}} since this is
+                                      an example of shell code.
+- Menu Item            :: menu      - User authentication
+- Camera Message       :: message   - No list of APIs
+- API or partial API   :: api       - /ccapi/ver100/topurlfordev or
+                                      just  topurlfordev
+  
+* Start of project
+:LOGBOOK:
+CLOCK: [2026-05-26 Tue 15:23]--[2026-05-26 Tue 19:23] =>  4:00
+CLOCK: [2026-05-26 Tue 14:32]--[2026-05-26 Tue 15:20] =>  0:48
+CLOCK: [2026-05-26 Tue 11:18]--[2026-05-26 Tue 11:53] =>  0:35
+CLOCK: [2026-05-26 Tue 07:59]--[2026-05-26 Tue 08:25] =>  0:26
+CLOCK: [2026-05-25 Mon 13:00]--[2026-05-25 Mon 21:50] =>  8:50
+:END:
+Started the project.  This entry is being made the morning after.
+
+I eventually got the camera to respond to curl without user and
+password: ~curl http://192.168.1.30:8080/ccapi/ver100/topurlfordev~.
+I disabled User authentication, HTTPS, and IPv6.  HTTPS failed because
+the certificate was not trusted.  User authentication may work but I
+haven't tried.  The initial mistake was trying ~curl
+http://192.168.1.30:8080/ccapi~ that was suggested by the camera when
+it first is trying to establish a connection.  This returned
+*No list of APIs*.  A [[https://developercommunity.usa.canon.com/s/question/0D5Rn00001KPnOdKAL/no-list-of-apis-r6m3][discussion]] in Canon's developer
+community suggested the topurlfordev path.
+
+"normal double quote" \\
+'normal single quote' \\
+“This is a pretty double quote.” \\
+‘While this is a pretty single quote.’
+
+I started mapping out the menu items of the R5 Mark II version 1.3.0
+matched with the *CCAPI* calls and eventually created
+=r5mkII.list=.  ~fumble.sh~ is a dorky script that
+does a *GET* for each API where the "get" attribute is true
+in the list of APIs produced by the ~topurlfordev~ call
+returns.  The exception is a few which appear to go into some type of
+continuous query mode.
+
+One of the discoveries yesterday was if the *afmethod* is set to a
+*notracking* value such as *notracking_spot*, then *ability* field in
+the *afsubject* attribute become a list with just *none* because
+subject tracking is disabled in this case.  The point is that the
+*ability* field, which is the list of possible values, changes.  I am
+referring to the =ver100/shooting/settings= API.
+
+* Tangent -- Tweaks to Org mode
+:LOGBOOK:
+CLOCK: [2026-06-05 Fri 08:44]--[2026-06-05 Fri 09:27] =>  0:43
+CLOCK: [2026-06-01 Mon 12:45]--[2026-06-01 Mon 15:28] =>  2:43
+CLOCK: [2026-05-31 Sun 16:53]--[2026-05-31 Sun 18:53] =>  2:00
+:END:
+It appears that it was about the 27th of May that I got off on a
+tangent of tweaking Org mode.  It started when I was trying to do the
+text for [[Start of project]] above.  The main problem is me.  I don't
+know what I want or need.  I want the various special items to be set
+off.  Why I don't have a clue.  For example, program code, shell
+commands, in this case there are menu items in the camera as well as
+functions in the camera, there are responses that the camera gives,
+there are responses that the API gives, etc.  I would like to have
+each of those with its own style while editing in Emacs as well as the
+HTML output.
+
+Another tangent I took during those days is looking at [[https://www.w3.org/publishing/epub3/][EPUB]] and I
+stirred the hornets nest when I started a [[https://github.com/w3c/epub-specs/discussions/3014#discussion-10153655][discussion]].  But, long story
+short, EPUB is more or less the "XML Syntax" of HTML along with some
+other XML files packaged in a ZIP file.  Something I think will be
+easy to produce when the time comes.
+
+And now, today, I am going to start ~org-new-emphasis.el~ with the
+goal of having a bakers dozen (13) different emphasis styles.  Seems
+like that should be ample.
+
+Well... no.  Full stop, reverse, punt, drop back five yards.  The
+org-emphasis-alist variable has a defcustom but it is actually a
+constant.  The mapping of "*" to bold, etc is hard coded not only into
+a few different places in org.el but also in at least the export
+process ox.el, etc.  I still think it could be cleaned up so that
+org-emphasis-alist could actually be customized and perhaps even
+extended to more than six entries but I got fairly discouraged.
+
+Then I thought, why muck with the existing emphasis code?  Why not
+just implement something completely separate so I started looking at
+the export process.  Right now, I am thinking about adding "before
+advice" to org-macro-initialize-templates.  But... often as I'm
+looking at all this code, I get pretty discouraged.
+
+* Mapping CCAPI calls to R5 Mark II menu items.
+:LOGBOOK:
+CLOCK: [2026-06-03 Wed 19:41]--[2026-06-03 Wed 21:01] =>  1:20
+CLOCK: [2026-06-02 Tue 19:20]--[2026-06-02 Tue 20:06] =>  0:46
+CLOCK: [2026-06-01 Mon 15:29]--[2026-06-01 Mon 18:14] =>  2:45
+:END:
+All of the APIs that start with ver1[01]0/shotting/settings/... have a
+key in one of the ver1[01]0/shooting/settings output except for
+hfflickertv.  All this to say that 74 of the 119 APIs match up nicely
+leaving just 45 to map out otherwise.
+
+The ver100/functions/fanmode and ver100/functions/fanspeed APIs show
+up even though the menu item doesn't appear until a grip with a fan is
+attached.  fanmode shows up as "off" with ability of "off".
+
+Things I need to check on via the developers forum:
+ * There are seven keys in ver100/shooting/settings that have no
+   matching API to set the values.  These are afeye, afsubject,
+   autoofftemp, frameratereduce, imagereview, previewaf, and
+   silentshutter.
+ * hfflickertv has an API
+ * Does "movie mode" work on cameras with a hard switch like the R5
+   Mark II?
+   
+* Write Simple Dump Code
+:LOGBOOK:
+CLOCK: [2026-06-05 Fri 09:34]--[2026-06-05 Fri 12:37] =>  3:03
+:END:
+I am going to write some simple code that will walk through all of the
+modes and retrieve the shooting settings and output them in a form
+that is easy to compare.  This is kinda the first step to one of the
+things I want to be able to achieve.
+
+Well... that completely failed.  dump-modes.sh points out that some
+very key settings are not handled by CCAPI.  For example, in ISO speed
+settings, there is the Min. shutter spd item which has a slider.  That
+entire concept isn't in CCAPI.  So... I may just give up on this idea.
+I definitely need to reconsider what I'm going to do with it.
+
+* Stopping for now
+:LOGBOOK:
+CLOCK: [2026-06-05 Fri 14:03]--[2026-06-05 Fri 15:05] =>  1:02
+:END:
+I think I'm going to clean up the directory, make a git commit, make a
+repo on GitHub, and quit for now.  There is nothing I can think of
+that the API can do that I want to do.
+
+You probably need an account on developercommunity.usa.canon.com to
+see this but I wrote a note explaining my hopes and disappointments:
+[[https://developercommunity.usa.canon.com/s/question/0D5Rn00001UgOKNKA3/min-speed-setting-on-r5-mark-ii][Min. speed setting on R5 Mark II]].
+
