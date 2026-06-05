@@ -1,0 +1,11 @@
+{
+  "value": "whole_area",
+  "ability": [
+    "spot",
+    "expand_around",
+    "flexible_zone_1",
+    "whole_area",
+    "notracking_spot",
+    "notracking_expand_around"
+  ]
+}

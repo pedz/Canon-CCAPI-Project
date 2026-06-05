@@ -1,0 +1,13 @@
+{
+  "value": "standard",
+  "ability": [
+    "standard",
+    "portrait",
+    "landscape",
+    "neutral",
+    "faithful",
+    "monochrome",
+    "auto",
+    "finedetail"
+  ]
+}

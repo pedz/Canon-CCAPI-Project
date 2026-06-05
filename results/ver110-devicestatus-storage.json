@@ -1,0 +1,20 @@
+{
+  "storagelist": [
+    {
+      "name": "card1",
+      "path": "/ccapi/ver140/contents/card1",
+      "accesscapability": "readwrite",
+      "maxsize": 512092798976,
+      "spacesize": 512071041024,
+      "contentsnumber": 1
+    },
+    {
+      "name": "card2",
+      "path": "/ccapi/ver140/contents/card2",
+      "accesscapability": "readwrite",
+      "maxsize": 256473300992,
+      "spacesize": 256447086592,
+      "contentsnumber": 1
+    }
+  ]
+}

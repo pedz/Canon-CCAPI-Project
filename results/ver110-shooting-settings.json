@@ -1,0 +1,114 @@
+{
+  "lvzoom": {
+    "value": "1",
+    "ability": [
+      "1",
+      "6",
+      "15"
+    ]
+  },
+  "stillimagequality": {
+    "value": {
+      "raw": "craw",
+      "jpeg": "none"
+    },
+    "ability": {
+      "raw": [
+        "none",
+        "raw",
+        "craw"
+      ],
+      "jpeg": [
+        "none",
+        "large",
+        "medium",
+        "small1",
+        "small2"
+      ]
+    }
+  },
+  "stillimagecompression_large": {
+    "value": 8,
+    "ability": {
+      "min": 1,
+      "max": 10,
+      "step": 1
+    }
+  },
+  "stillimagecompression_medium": {
+    "value": 8,
+    "ability": {
+      "min": 1,
+      "max": 10,
+      "step": 1
+    }
+  },
+  "stillimagecompression_small1": {
+    "value": 8,
+    "ability": {
+      "min": 1,
+      "max": 10,
+      "step": 1
+    }
+  },
+  "stillimagecompression_small2": {
+    "value": 8,
+    "ability": {
+      "min": 1,
+      "max": 10,
+      "step": 1
+    }
+  },
+  "hdr": {
+    "value": "off",
+    "ability": [
+      "pq",
+      "off"
+    ]
+  },
+  "soundrecording": {
+    "value": "",
+    "ability": []
+  },
+  "shuttermode": {
+    "value": "electronic",
+    "ability": [
+      "elec_1st_curtain",
+      "mechanical",
+      "electronic"
+    ]
+  },
+  "trackingsetting": {
+    "value": "enable",
+    "ability": [
+      "enable",
+      "disable"
+    ]
+  },
+  "highframerate": {
+    "value": "disable",
+    "ability": []
+  },
+  "antiflickershoot": {
+    "value": "disable",
+    "ability": [
+      "disable",
+      "enable"
+    ]
+  },
+  "hfantiflickershoot": {
+    "value": "disable",
+    "ability": [
+      "disable",
+      "enable"
+    ]
+  },
+  "moviecropping": {
+    "value": "disable",
+    "ability": []
+  },
+  "movieformat": {
+    "value": "xfhevcs-ycc422-10bit",
+    "ability": []
+  }
+}

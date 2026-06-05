@@ -1,0 +1,557 @@
+The six APIs that have flicker in their name:
+
+ver110/shooting/control/flickerdetection -- only POST
+ver110/shooting/settings/antiflickershoot -- in shooting settings
+ver110/shooting/control/hfflickerdetection -- only POST
+ver110/shooting/settings/hfantiflickershoot -- in shooting settings
+ver110/shooting/control/hfflickertv -- only POST
+ver110/shooting/settings/hfflickertv -- not in shooting settings
+----------------------------------------------------------------
+API that has only a PUT:
+
+ver100/shooting/liveview/afframeposition
+----------------------------------------------------------------
+APIs that do not have a GET
+
+ver100/functions/cardformat
+ver100/functions/sensorcleaning
+ver100/shooting/control/shutterbutton
+ver100/shooting/control/shutterbutton/manual
+ver100/shooting/control/recbutton
+ver100/shooting/control/drivefocus
+ver100/shooting/control/af
+ver100/shooting/liveview
+ver100/shooting/liveview/angleinformation
+ver100/shooting/liveview/afframeposition
+ver100/functions/reboot
+ver110/functions/networkconnection
+ver110/shooting/liveview/clickwb
+ver110/shooting/control/flickerdetection -- see above
+ver110/shooting/control/hfflickerdetection -- see above
+ver110/shooting/control/hfflickertv -- see above
+----------------------------------------------------------------
+APIs that do not appear to have any matching menu but might get status of the camera
+
+ver100/devicestatus/lens                               | Gives output of what lens is attached.
+ver100/devicestatus/powerzoomstatus                    | These may change when a power zoom is attached 
+ver100/shooting/control/powerzoom                      |
+ver100/devicestatus/temperature                        | Sample says simply "normal"
+ver100/event/monitoring                                | Gets live view monitoring events
+ver100/functions/cors/corssetting                      | Not sure what these do yet
+ver100/functions/cors/origin                           |
+ver100/functions/fanmode                               | When grip with fan is attached
+ver100/functions/fanspeed                              |
+ver100/functions/reboot                                | Restarts the processor
+ver100/shooting/control/af                             | drives the auto focus
+ver100/shooting/control/drivefocus                     | I need to play with thisxxxxs
+ver100/shooting/control/moviemode                      | I need to ask -- switches into movie mode
+ver100/shooting/control/recbutton                      | The record button
+ver100/shooting/control/shutterbutton                  | The shutter button
+ver100/shooting/control/shutterbutton/manual           | Release, half press, and press the shutter button
+ver100/shooting/information/recordable                 | Gets number of still shots or movie seconds
+ver100/shooting/liveview                               | Stuff about live view
+ver100/shooting/liveview/afframeposition               |
+ver100/shooting/liveview/angleinformation              |
+ver100/shooting/liveview/flip                          |
+ver100/shooting/liveview/flipdetail                    |
+ver100/shooting/liveview/framerate                     |
+ver100/shooting/liveview/multipart                     |
+ver100/shooting/liveview/rtp                           |
+ver100/shooting/liveview/rtpsessiondesc                |
+ver100/shooting/liveview/scroll                        |
+ver100/shooting/liveview/scrolldetail                  |
+ver110/customfunction/exposureincrements/flashexposure | Is the flash menu gone if no flash is attached?
+----------------------------------------------------------------
+APIs with only GET:
+
+ver100/deviceinformation                               | Camera model, firmware, etc
+ver100/devicestatus/battery                            | Gets the battery infomation
+ver100/devicestatus/lens                               | What lens is attached
+ver100/devicestatus/temperature                        | What is the camera's temperatur
+ver100/functions/ssl/cacert                            | Gets the root certificate
+ver100/shooting/settings                               | Gets majority of the camera's settings
+ver100/shooting/information/recordable                 | Gets number of still shots or movie seconds
+ver100/shooting/liveview/flip                          | Not looking at liveview right now
+ver100/shooting/liveview/flipdetail                    | Not looking at liveview right now
+ver100/shooting/liveview/rtpsessiondesc                | Not looking at liveview right now
+ver100/devicestatus/powerzoomstatus                    | Perhaps if power zoom is attached
+ver110/devicestatus/storage                            | Gets what cards are installed
+ver110/devicestatus/currentstorage                     | Which card data is being stored in
+ver110/devicestatus/currentdirectory                   | Where data is being stored - a path
+ver110/devicestatus/batterylist                        | Same as battery but also its location
+ver110/shooting/settings                               | Gets added camera settings
+ver110/customfunction/exposureincrements/av            | What increments of aperture the camera is capable of
+ver110/customfunction/exposureincrements/tv            | What increments of shutter speed the camera is capable of
+ver110/customfunction/exposureincrements/exposure      | What increments of exposure the camera is capable of
+ver110/customfunction/exposureincrements/flashexposure | I assume what increments of flash the camera is capable of
+ver110/customfunction/isoincrements                    | What increments of ISO the camera is capable of
+----------------------------------------------------------------
+Unused APIs so far
+
+ver110/customfunction/exposureincrements/av
+ver110/customfunction/exposureincrements/tv
+ver110/devicestatus/batterylist
+ver110/devicestatus/currentdirectory
+ver110/devicestatus/currentstorage
+ver110/devicestatus/storage
+ver110/event/polling
+ver110/functions/networkconnection
+ver110/shooting/liveview/clickwb
+ver140/contents
+----------------------------------------------------------------
+Shooting Settings APIs all of which match up to the
+ver100/shooting/settings or ver110/shooting/settings GET
+
+ver100/shooting/settings/afmethod
+ver100/shooting/settings/afoperation
+ver100/shooting/settings/av
+ver100/shooting/settings/colortemperature
+ver100/shooting/settings/colortemperature2
+ver100/shooting/settings/colortemperature3
+ver100/shooting/settings/colortemperature4
+ver100/shooting/settings/drive
+ver100/shooting/settings/flash
+ver100/shooting/settings/powerzoom
+ver100/shooting/settings/soundrecording/attenuator/acc
+ver100/shooting/settings/soundrecording/attenuator/extmic
+ver100/shooting/settings/soundrecording/attenuator/intmic
+ver100/shooting/settings/soundrecording/level/acc
+ver100/shooting/settings/soundrecording/level/extmic
+ver100/shooting/settings/soundrecording/level/intmic
+ver100/shooting/settings/soundrecording/mode/acc
+ver100/shooting/settings/soundrecording/mode/extmic
+ver100/shooting/settings/soundrecording/mode/intmic
+ver100/shooting/settings/soundrecording/windfilter/acc
+ver100/shooting/settings/soundrecording/windfilter/extmic
+ver100/shooting/settings/soundrecording/windfilter/intmic
+ver100/shooting/settings/tv
+ver110/shooting/settings/antiflickershoot
+ver110/shooting/settings/hfantiflickershoot
+ver110/shooting/settings/hfflickertv -- no value in settings
+ver110/shooting/settings/highframerate
+ver110/shooting/settings/lvzoom
+ver110/shooting/settings/moviecropping
+ver110/shooting/settings/movieformat
+ver110/shooting/settings/shuttermode
+ver110/shooting/settings/soundrecording
+ver110/shooting/settings/stillimagequality
+ver110/shooting/settings/trackingsetting
+----------------------------------------------------------------
+| Still | still-menu    | Tab 1/9   | JPEG/HEIF quality                    | ver110/shooting/settings | stillimagecompression_large            | ver110/shooting/settings/stillimagecompression/large
+| Still | still-menu    | Tab 1/9   | JPEG/HEIF quality                    | ver110/shooting/settings | stillimagecompression_medium           | ver110/shooting/settings/stillimagecompression/medium
+| Still | still-menu    | Tab 1/9   | JPEG/HEIF quality                    | ver110/shooting/settings | stillimagecompression_small1           | ver110/shooting/settings/stillimagecompression/small1
+| Still | still-menu    | Tab 1/9   | JPEG/HEIF quality                    | ver110/shooting/settings | stillimagecompression_small2           | ver110/shooting/settings/stillimagecompression/small2
+| Still | still-menu    | Tab 1/9   | Img type/size                        | ver110-shooting-settings | stillimagequality                      | ver100/shooting/settings/moviequality
+| Still | still-menu    | Tab 1/9   | Dual Pixel Raw                       | N/A
+| Still | still-menu    | Tab 1/9   | Cropping/aspect ratio                | ver110-shooting-settings | stillimageaspectratio                  | ver100/shooting/settings/stillimageaspectratio
+| Still | still-menu    | Tab 2/9   | Expo. comp. / AEB                    | ver110-shooting-settings | exposure                               | ver100/shooting/settings/exposure
+| Still | still-menu    | Tab 2/9   | Expo. comp. / AEB                    | ver110-shooting-settings | aeb                                    | ver100/shooting/settings/aeb
+| Still | still-menu    | Tab 2/9   | ISO speed settings                   | ver110-shooting-settings | iso                                    | ver100/shooting/settings/iso
+| Still | still-menu    | Tab 2/9   | Anti-flicker shoot.                  | ver110-shooting-settings | antiflickershoot                       | ver110/shooting/control/flickerdetection
+| Still | still-menu    | Tab 2/9   | HF anti-flicker shooting             | ver110-shooting-settings | hfantiflickershoot                     | ver110/shooting/control/hfflickerdetection
+| Still | still-menu    | Tab 2/9   | External Speedlite control           | N/A
+| Still | still-menu    | Tab 2/9   | Metering mode                        | ver110-shooting-settings | metering                               | ver100/shooting/settings/metering
+| Still | still-menu    | Tab 2/9   | Detect priority AE while AF          | N/A
+| Still | still-menu    | Tab 3/9   | Picture Style                        | ver100/shooting/settings | picturestyle                           | ver100/shooting/settings/picturestyle
+| Still | still-menu    | Tab 3/9   | Picture Style                        | ver100/shooting/settings | picturestyle_auto                      | ver100/shooting/settings/picturestyle/auto
+| Still | still-menu    | Tab 3/9   | Picture Style                        | ver100/shooting/settings | picturestyle_standard                  | ver100/shooting/settings/picturestyle/standard
+| Still | still-menu    | Tab 3/9   | Picture Style                        | ver100/shooting/settings | picturestyle_portrait                  | ver100/shooting/settings/picturestyle/portrait
+| Still | still-menu    | Tab 3/9   | Picture Style                        | ver100/shooting/settings | picturestyle_landscape                 | ver100/shooting/settings/picturestyle/landscape
+| Still | still-menu    | Tab 3/9   | Picture Style                        | ver100/shooting/settings | picturestyle_finedetail                | ver100/shooting/settings/picturestyle/finedetail
+| Still | still-menu    | Tab 3/9   | Picture Style                        | ver100/shooting/settings | picturestyle_neutral                   | ver100/shooting/settings/picturestyle/neutral
+| Still | still-menu    | Tab 3/9   | Picture Style                        | ver100/shooting/settings | picturestyle_faithful                  | ver100/shooting/settings/picturestyle/faithful
+| Still | still-menu    | Tab 3/9   | Picture Style                        | ver100/shooting/settings | picturestyle_monochrome                | ver100/shooting/settings/picturestyle/monochrome
+| Still | still-menu    | Tab 3/9   | Picture Style                        | ver100/shooting/settings | picturestyle_userdef1                  | ver100/shooting/settings/picturestyle/userdef1
+| Still | still-menu    | Tab 3/9   | Picture Style                        | ver100/shooting/settings | picturestyle_userdef2                  | ver100/shooting/settings/picturestyle/userdef2
+| Still | still-menu    | Tab 3/9   | Picture Style                        | ver100/shooting/settings | picturestyle_userdef3                  | ver100/shooting/settings/picturestyle/userdef3
+| Still | still-menu    | Tab 3/9   | Picture Style                        | ver100/shooting/settings | picturestyle_userdef1_basepicturestyle | ver100/shooting/settings/picturestyle/userdef1/basepicturestyle
+| Still | still-menu    | Tab 3/9   | Picture Style                        | ver100/shooting/settings | picturestyle_userdef2_basepicturestyle | ver100/shooting/settings/picturestyle/userdef2/basepicturestyle
+| Still | still-menu    | Tab 3/9   | Picture Style                        | ver100/shooting/settings | picturestyle_userdef3_basepicturestyle | ver100/shooting/settings/picturestyle/userdef3/basepicturestyle
+| Still | still-menu    | Tab 3/9   | Color space                          | ver100/shooting/settings | colorspace                             | ver100/shooting/settings/colorspace
+| Still | still-menu    | Tab 3/9   | Clarity                              | N/A
+| Still | still-menu    | Tab 3/9   | HDR shooting (PQ)                    | ver110/shooting/settings | hdr                                    | ver110/shooting/settings/hdr
+| Still | still-menu    | Tab 3/9   | Auto Lighting Optimizer              | N/A
+| Still | still-menu    | Tab 3/9   | Hightlight tone priority             |
+| Still | still-menu    | Tab 4/9   | White balance                        | ver100/shooting/settings/wb
+| Still | still-menu    | Tab 4/9   | Set Custom WB                        |
+| Still | still-menu    | Tab 4/9   | WB Shift/Brk.                        | ver100/shooting/settings/wbshift
+| Still | still-menu    | Tab 4/9   | WB Shift/Brk.                        | ver100/shooting/settings/wbbracket
+| Still | still-menu    | Tab 4/9   | Lens aberration correction           |
+| Still | still-menu    | Tab 4/9   | Long exp. noise reduction            |
+| Still | still-menu    | Tab 4/9   | High ISO speed NR                    |
+| Still | still-menu    | Tab 4/9   | Dust Delete Data                     |
+| Still | still-menu    | Tab 5/9   | Multiple exposure                    |
+| Still | still-menu    | Tab 5/9   | Focus bracketing                     | ver100/shooting/settings/focusbracketing
+| Still | still-menu    | Tab 5/9   | Focus bracketing                     | ver100/shooting/settings/focusbracketing/numberofshots
+| Still | still-menu    | Tab 5/9   | Focus bracketing                     | ver100/shooting/settings/focusbracketing/focusincrement
+| Still | still-menu    | Tab 5/9   | Focus bracketing                     | ver100/shooting/settings/focusbracketing/exposuresmoothing
+| Still | still-menu    | Tab 5/9   | Focus bracketing                     | ver100/shooting/settings/focusbracketing/depthcomposite
+| Still | still-menu    | Tab 5/9   | Focus bracketing                     | ver100/shooting/settings/focusbracketing/cropdepthcomp
+| Still | still-menu    | Tab 5/9   | Focus bracketing                     | ver100/shooting/settings/focusbracketing/flashinterval
+| Still | still-menu    | Tab 6/9   | Drive mode                           |
+| Still | still-menu    | Tab 6/9   | Pre-cont. shoot                      |
+| Still | still-menu    | Tab 6/9   | Interval timer                       |
+| Still | still-menu    | Tab 6/9   | Bulb timer                           |
+| Still | still-menu    | Tab 6/9   | Silent shutter function              |
+| Still | still-menu    | Tab 6/9   | Shutter mode                         |
+| Still | still-menu    | Tab 6/9   | Release shutter without card         |
+| Still | still-menu    | Tab 7/9   | IS (Image Stabilizer) mode           |
+| Still | still-menu    | Tab 7/9   | Customize Quick Controls             |
+| Still | still-menu    | Tab 7/9   | Metering timer                       |
+| Still | still-menu    | Tab 8/9   | Image review                         |
+| Still | still-menu    | Tab 8/9   | High speed display                   |
+| Still | still-menu    | Tab 8/9   | Blackout-free display                |
+| Still | still-menu    | Tab 8/9   | Display simulation                   |
+| Still | still-menu    | Tab 8/9   | OVF sim. view assist                 |
+| Still | still-menu    | Tab 8/9   | HDR/C.Log View Assist.               |
+| Still | still-menu    | Tab 9/9   | Shooting info. disp.                 |
+| Still | still-menu    | Tab 9/9   | Display frame rate set.              |
+| Still | still-menu    | Tab 9/9   | VF magnification                     |
+| Still | still-menu    | Tab 9/9   | VF display format                    |
+| Still | still-menu    | Tab 9/9   | Reverse display                      |
+| Still | still-menu    | Tab 9/9   | Auto pwr off temp.                   | autoofftemp
+| Still | af-menu       | Tab 1/7   | AF operation                         |
+| Still | af-menu       | Tab 1/7   | AF area                              |
+| Still | af-menu       | Tab 1/7   | Whole area tracking Servo AF         |
+| Still | af-menu       | Tab 1/7   | Focus mode                           |
+| Still | af-menu       | Tab 2/7   | Subject to detect                    |
+| Still | af-menu       | Tab 2/7   | Eye detection                        |
+| Still | af-menu       | Tab 2/7   | Register people priority             |
+| Still | af-menu       | Tab 2/7   | Action Priority                      |
+| Still | af-menu       | Tab 3/7   | AUTO                                 |
+| Still | af-menu       | Tab 3/7   | M                                    |
+| Still | af-menu       | Tab 3/7   | SP                                   |
+| Still | af-menu       | Tab 4/7   | Servo 1st image priority             |
+| Still | af-menu       | Tab 4/7   | One-Shot AF release prior.           |
+| Still | af-menu       | Tab 4/7   | Preview AF                           |
+| Still | af-menu       | Tab 4/7   | Lens drive when AF impossible        |
+| Still | af-menu       | Tab 4/7   | AF-assist beam firing                |
+| Still | af-menu       | Tab 5/7   | Limit AF areas                       |
+| Still | af-menu       | Tab 5/7   | Orientation linked AF point          |
+| Still | af-menu       | Tab 5/7   | Limit subject to detect              |
+| Still | af-menu       | Tab 5/7   | L/R eye detection                    |
+| Still | af-menu       | Tab 6/7   | MF peaking settings                  |
+| Still | af-menu       | Tab 6/7   | Focus guide                          |
+| Still | af-menu       | Tab 6/7   | Lens electronic MF                   |
+| Still | af-menu       | Tab 7/7   | Register/recall AF-related settings  |
+| Still | af-menu       | Tab 7/7   | AF Setting Guide URL                 |
+| Still | playback-menu | Tab 1/5   | Protect images                       |
+| Still | playback-menu | Tab 1/5   | Erase images                         |
+| Still | playback-menu | Tab 1/5   | Rotate stills                        |
+| Still | playback-menu | Tab 1/5   | Change mov rotate info               |
+| Still | playback-menu | Tab 1/5   | Rating                               |
+| Still | playback-menu | Tab 1/5   | Protect when setting the rating      |
+| Still | playback-menu | Tab 2/5   | Still Image copy                     |
+| Still | playback-menu | Tab 2/5   | Print order                          |
+| Still | playback-menu | Tab 3/5   | RAW image processing                 |
+| Still | playback-menu | Tab 3/5   | In-Camera Upscaling                  |
+| Still | playback-menu | Tab 3/5   | Resize                               |
+| Still | playback-menu | Tab 3/5   | Cropping                             |
+| Still | playback-menu | Tab 3/5   | HEIF -> JPEG conversion              |
+| Still | playback-menu | Tab 4/5   | Slide show                           |
+| Still | playback-menu | Tab 4/5   | VR preview                           |
+| Still | playback-menu | Tab 4/5   | Set image search conditions          |
+| Still | playback-menu | Tab 4/5   | View from last seen                  |
+| Still | playback-menu | Tab 4/5   | Magnification                        |
+| Still | playback-menu | Tab 4/5   | Blur/Out-of-Focus image detection    |
+| Still | playback-menu | Tab 5/5   | Playback information                 |
+| Still | playback-menu | Tab 5/5   | Highlight alert                      |
+| Still | playback-menu | Tab 5/5   | AF point disp.                       |
+| Still | playback-menu | Tab 5/5   | Playback grid                        |
+| Still | playback-menu | Tab 5/5   | Movie play count                     |
+| Still | playback-menu | Tab 5/5   | Memo audio quality                   |
+| Still | comm-menu     | Tab 1/4   | Network settings                     | ver100/functions/connectsetting
+| Still | comm-menu     | Tab 1/4   | Network settings                     | ver100/functions/ftp/connectionnum
+| Still | comm-menu     | Tab 1/4   | Network settings                     | ver100/functions/ssl/cacert
+| Still | comm-menu     | Tab 1/4   | Network settings                     | ver100/functions/ssl/servercert/commonname
+| Still | comm-menu     | Tab 1/4   | Airplane mode                        |
+| Still | comm-menu     | Tab 1/4   | Bluetooth settings                   |
+| Still | comm-menu     | Tab 1/4   | Camera name                          |
+| Still | comm-menu     | Tab 1/4   | Error details                        |
+| Still | comm-menu     | Tab 1/4   | MAC address                          |
+| Still | comm-menu     | Tab 2/4   | Transfer images to FTP server        |
+| Still | comm-menu     | Tab 2/4   | Connect to EOS Utility               |
+| Still | comm-menu     | Tab 2/4   | Upload to image.canon                |
+| Still | comm-menu     | Tab 2/4   | Sync time between cameras            |
+| Still | comm-menu     | Tab 2/4   | Connect to smartphoone(tablet)       |
+| Still | comm-menu     | Tab 2/4   | Connect to Wireless Remote           |
+| Still | comm-menu     | Tab 3/4   | Camera Control API                   |
+| Still | comm-menu     | Tab 4/4   | GPS settings                         |
+| Still | comm-menu     | Tab 4/4   | Choose USB connection app            |
+| Still | comm-menu     | Tab 4/4   | Save/load comm. settings on card     |
+| Still | comm-menu     | Tab 4/4   | Reset communication settings         |
+| Still | setup-menu    | Tab 1/6   | Record func+card/folder sel.         | ver100/functions/cardselection/stillimage
+| Still | setup-menu    | Tab 1/6   | Record func+card/folder sel.         | ver100/functions/cardselection/movie
+| Still | setup-menu    | Tab 1/6   | Record func+card/folder sel.         | ver100/functions/recordfunctions/movie
+| Still | setup-menu    | Tab 1/6   | Record func+card/folder sel.         | ver100/functions/recordfunctions/separate
+| Still | setup-menu    | Tab 1/6   | Record func+card/folder sel.         | ver100/functions/recordfunctions/stillimage
+| Still | setup-menu    | Tab 1/6   | File numbering                       |
+| Still | setup-menu    | Tab 1/6   | Clip Number                          |
+| Still | setup-menu    | Tab 1/6   | File name                            |
+| Still | setup-menu    | Tab 1/6   | Format card                          | ver100/functions/cardformat
+| Still | setup-menu    | Tab 1/6   | Auto rotate                          |
+| Still | setup-menu    | Tab 1/6   | Add movie rotate info                |
+| Still | setup-menu    | Tab 2/6   | Date/Time/Zone                       | ver100/functions/datetime
+| Still | setup-menu    | Tab 2/6   | Language                             |
+| Still | setup-menu    | Tab 2/6   | System frequency                     |
+| Still | setup-menu    | Tab 2/6   | Help text size                       |
+| Still | setup-menu    | Tab 2/6   | Beep                                 | ver100/functions/beep
+| Still | setup-menu    | Tab 2/6   | Volume                               |
+| Still | setup-menu    | Tab 2/6   | Audio monitor                        |
+| Still | setup-menu    | Tab 3/6   | Screen brightness                    |
+| Still | setup-menu    | Tab 3/6   | Viewfinder brightness                |
+| Still | setup-menu    | Tab 3/6   | Screen/viewfinder color tone         |
+| Still | setup-menu    | Tab 3/6   | Fine-tune VF color tone              |
+| Still | setup-menu    | Tab 3/6   | Screen/viewfinder display            |
+| Still | setup-menu    | Tab 3/6   | UI magnification                     |
+| Still | setup-menu    | Tab 3/6   | HDMI resolution                      |
+| Still | setup-menu    | Tab 4/6   | Shutter at shutdown                  |
+| Still | setup-menu    | Tab 4/6   | Sensor cleaning                      | ver100/functions/sensorcleaning
+| Still | setup-menu    | Tab 4/6   | Manage password                      |
+| Still | setup-menu    | Tab 4/6   | Power saving                         | ver100/functions/autopoweroff
+| Still | setup-menu    | Tab 4/6   | Power saving                         | ver100/functions/displayoff
+| Still | setup-menu    | Tab 5/6   | Reset camera                         |
+| Still | setup-menu    | Tab 5/6   | Custom shooting mode (C1-C3)         |
+| Still | setup-menu    | Tab 5/6   | Save/load cam settings on card       |
+| Still | setup-menu    | Tab 6/6   | Battery info.                        | ver100/devicestatus/battery
+| Still | setup-menu    | Tab 6/6   | Copyright information                |
+| Still | setup-menu    | Tab 6/6   | Show log                             |
+| Still | setup-menu    | Tab 6/6   | Manual/software URL                  |
+| Still | setup-menu    | Tab 6/6   | Certification Logo Display           |
+| Still | setup-menu    | Tab 6/6   | Firmware                             | ver100/deviceinformation | firmwareversion
+| Still | control-menu  | Tab 1/4   | Customize buttons for shooting       |
+| Still | control-menu  | Tab 1/4   | Customize dials/control ring         |
+| Still | control-menu  | Tab 1/4   | Dials direction to set Tv/Av         |
+| Still | control-menu  | Tab 1/4   | Control ring direction to set Tv/Av  |
+| Still | control-menu  | Tab 1/4   | Switch Main dial / Quick control 2 wh|
+| Still | control-menu  | Tab 1/4   | Touch Shutter                        |
+| Still | control-menu  | Tab 1/4   | Multi function lock                  |
+| Still | control-menu  | Tab 2/4   | Touch & drag AF settings             |
+| Still | control-menu  | Tab 2/4   | AF area selection control            |
+| Still | control-menu  | Tab 2/4   | sensitivity- AF pt select            |
+| Still | control-menu  | Tab 2/4   | Focus/control ring                   |
+| Still | control-menu  | Tab 2/4   | Focus ring rotation                  |
+| Still | control-menu  | Tab 2/4   | RF lens MF focus ring sensitivity    |
+| Still | control-menu  | Tab 3/4   | Customize buttons for playback       |
+| Still | control-menu  | Tab 3/4   | Image jump with main dial            |
+| Still | control-menu  | Tab 3/4   | Img jump v/Hold: Record memo button +|
+| Still | control-menu  | Tab 3/4   | Switch Main dial / Quick control 2 du|
+| Still | control-menu  | Tab 4/4   | Eye control                          |
+| Still | control-menu  | Tab 4/4   | Touch control                        |
+| Still | control-menu  | Tab 4/4   | Clear all customized controls        |
+| Still | custom-menu   | Tab 1/4   | Restrict shooting modes              | ver100/shooting/settings/shootingmode
+| Still | custom-menu   | Tab 1/4   | Exposure level increments            | ver110/customfunction/exposureincrements/exposure
+| Still | custom-menu   | Tab 1/4   | ISO speed setting increments         | ver110/customfunction/isoincrements
+| Still | custom-menu   | Tab 1/4   | Speed from metering/ISO Auto         |
+| Still | custom-menu   | Tab 1/4   | Bracketing auto cancel               |
+| Still | custom-menu   | Tab 1/4   | Bracketing sequence                  |
+| Still | custom-menu   | Tab 1/4   | Number of bracketed shots            |
+| Still | custom-menu   | Tab 2/4   | Safety shift                         |
+| Still | custom-menu   | Tab 2/4   | Same expo. for new aperture          |
+| Still | custom-menu   | Tab 2/4   | AE lock meter. mode after focus      |
+| Still | custom-menu   | Tab 2/4   | Set shutter speed range              |
+| Still | custom-menu   | Tab 2/4   | Set aperture range                   |
+| Still | custom-menu   | Tab 2/4   | AE Microadjustment                   |
+| Still | custom-menu   | Tab 2/4   | FE Microadjustment                   |
+| Still | custom-menu   | Tab 3/4   | Continuous shooting speed            |
+| Still | custom-menu   | Tab 3/4   | Limit continuous shot count          |
+| Still | custom-menu   | Tab 4/4   | Add cropping information             |
+| Still | custom-menu   | Tab 4/4   | Default Erase option                 |
+| Still | custom-menu   | Tab 4/4   | Av setting without lens              |
+| Still | custom-menu   | Tab 4/4   | Release shutter w/o lens             |
+| Still | custom-menu   | Tab 4/4   | Retract lens on power off            |
+| Still | custom-menu   | Tab 4/4   | Add IPTC information                 |
+| Still | custom-menu   | Tab 4/4   | Clear all Custom Func. (C.Fn)        |
+| Still | star-menu     | Tab 1/1   | Add My Menu Tab                      |
+| Still | star-menu     | Tab 1/1   | Delete all My Menu tabs              |
+| Still | star-menu     | Tab 1/1   | Delete all items                     |
+| Still | star-menu     | Tab 1/1   | Menu display                         |
+| Movie | still-menu    | Tab 1/10  | Movie rec. size                      |
+| Movie | still-menu    | Tab 1/10  | High Frame Rate                      |
+| Movie | still-menu    | Tab 1/10  | Main rec. format                     |
+| Movie | still-menu    | Tab 1/10  | Movie cropping                       |
+| Movie | still-menu    | Tab 1/10  | Dual shooting (still&movie)          |
+| Movie | still-menu    | Tab 2/10  | Sound recording                      |
+| Movie | still-menu    | Tab 2/10  | Audio format                         |
+| Movie | still-menu    | Tab 2/10  | Audio settings                       |
+| Movie | still-menu    | Tab 2/10  | Audio Status                         |
+| Movie | still-menu    | Tab 3/10  | Exposure comp.                       |
+| Movie | still-menu    | Tab 3/10  | ISO speed settings                   |
+| Movie | still-menu    | Tab 3/10  | HF anti-flicker shooting             |
+| Movie | still-menu    | Tab 3/10  | Movie AV 1/8-stop incr.              |
+| Movie | still-menu    | Tab 3/10  | Movie Auto slow shutter              |
+| Movie | still-menu    | Tab 3/10  | Detect prioirty AE while AF          |
+| Movie | still-menu    | Tab 4/10  | Custom Picture                       |
+| Movie | still-menu    | Tab 4/10  | Picture Style                        |
+| Movie | still-menu    | Tab 4/10  | Clarity                              |
+| Movie | still-menu    | Tab 4/10  | HDR shooting (PQ)                    |
+| Movie | still-menu    | Tab 4/10  | HDR Movie Mode                       |
+| Movie | still-menu    | Tab 4/10  | Auto Lighting Optimize               |
+| Movie | still-menu    | Tab 4/10  | Highlight tone priority              |
+| Movie | still-menu    | Tab 5/10  | White balance                        |
+| Movie | still-menu    | Tab 5/10  | Set Custom WB                        |
+| Movie | still-menu    | Tab 5/10  | WB correction                        |
+| Movie | still-menu    | Tab 5/10  | Lens aberration correction           |
+| Movie | still-menu    | Tab 5/10  | High ISO speed NR                    |
+| Movie | still-menu    | Tab 6/10  | Pre-recording set.                   |
+| Movie | still-menu    | Tab 6/10  | Time-lapse movie                     |
+| Movie | still-menu    | Tab 7/10  | Movie self-timer                     |
+| Movie | still-menu    | Tab 7/10  | Tally lamp                           |
+| Movie | still-menu    | Tab 7/10  | IS (Image Stabilizer) mode           |
+| Movie | still-menu    | Tab 7/10  | Movie Auto level                     |
+| Movie | still-menu    | Tab 7/10  | Customize Quick Controls             |
+| Movie | still-menu    | Tab 7/10  | Metering timer                       |
+| Movie | still-menu    | Tab 8/10  | Metadata                             |
+| Movie | still-menu    | Tab 8/10  | Time code                            |
+| Movie | still-menu    | Tab 8/10  | HDR/C.Log View Assist.               |
+| Movie | still-menu    | Tab 8/10  | False color set.                     |
+| Movie | still-menu    | Tab 8/10  | Zebra settings                       |
+| Movie | still-menu    | Tab 9/10  | Shooting info. disp.                 |
+| Movie | still-menu    | Tab 9/10  | Quick Ctrl screen                    |
+| Movie | still-menu    | Tab 9/10  | VF display format                    |
+| Movie | still-menu    | Tab 9/10  | Reverse display                      |
+| Movie | still-menu    | Tab 10/10 | Auto pwr off temp.                   |
+| Movie | still-menu    | Tab 10/10 | Standby; Low res.                    |
+| Movie | still-menu    | Tab 10/10 | Shutdown warning guidance            |
+| Movie | still-menu    | Tab 10/10 | HDMI display                         |
+| Movie | still-menu    | Tab 10/10 | HDMI RAW otuput                      |
+| Movie | still-menu    | Tab 10/10 | HDMI output range for C. Log         |
+| Movie | af-menu       | Tab 1/5   | Movie Servo AF                       |
+| Movie | af-menu       | Tab 1/5   | AF area                              |
+| Movie | af-menu       | Tab 1/5   | Focus mode                           |
+| Movie | af-menu       | Tab 2/5   | Subject to detect                    |
+| Movie | af-menu       | Tab 2/5   | Eye detection                        |
+| Movie | af-menu       | Tab 2/5   | Register people priority             |
+| Movie | af-menu       | Tab 2/5   | Switching tracked subjects           |
+| Movie | af-menu       | Tab 3/5   | Movie Servo AF speed                 |
+| Movie | af-menu       | Tab 3/5   | Movie Servo AF track sens.           |
+| Movie | af-menu       | Tab 4/5   | Lens drive when AF impossible        |
+| Movie | af-menu       | Tab 4/5   | Limit AF areas                       |
+| Movie | af-menu       | Tab 4/5   | Limit subject to detect              |
+| Movie | af-menu       | Tab 4/5   | L/R eye detection                    |
+| Movie | af-menu       | Tab 6/5   | MF peaking settings                  |
+| Movie | af-menu       | Tab 6/5   | Focus guide                          |
+| Movie | af-menu       | Tab 6/5   | Lens electronic MF                   |
+| Movie | playback-menu | Tab 1/5   | Protect images                       |
+| Movie | playback-menu | Tab 1/5   | Erase images                         |
+| Movie | playback-menu | Tab 1/5   | Rotate stills                        |
+| Movie | playback-menu | Tab 1/5   | Change mov rotate info               |
+| Movie | playback-menu | Tab 1/5   | Rating                               |
+| Movie | playback-menu | Tab 1/5   | Protect when setting the rating      |
+| Movie | playback-menu | Tab 2/5   | Still Image copy                     |
+| Movie | playback-menu | Tab 2/5   | Print order                          |
+| Movie | playback-menu | Tab 3/5   | RAW image processing                 |
+| Movie | playback-menu | Tab 3/5   | In-Camera Upscaling                  |
+| Movie | playback-menu | Tab 3/5   | Resize                               |
+| Movie | playback-menu | Tab 3/5   | Cropping                             |
+| Movie | playback-menu | Tab 3/5   | HEIF -> JPEG conversion              |
+| Movie | playback-menu | Tab 4/5   | Slide show                           |
+| Movie | playback-menu | Tab 4/5   | VR preview                           |
+| Movie | playback-menu | Tab 4/5   | Set image search conditions          |
+| Movie | playback-menu | Tab 4/5   | View from last seen                  |
+| Movie | playback-menu | Tab 4/5   | Magnification                        |
+| Movie | playback-menu | Tab 4/5   | Blur/Out-of-Focus image detection    |
+| Movie | playback-menu | Tab 5/5   | Playback information                 |
+| Movie | playback-menu | Tab 5/5   | Highlight alert                      |
+| Movie | playback-menu | Tab 5/5   | AF point disp.                       |
+| Movie | playback-menu | Tab 5/5   | Playback grid                        |
+| Movie | playback-menu | Tab 5/5   | Movie play count                     |
+| Movie | playback-menu | Tab 5/5   | Memo audio quality                   |
+| Movie | comm-menu     | Tab 1/4   | Network settings                     |
+| Movie | comm-menu     | Tab 1/4   | Airplane mode                        |
+| Movie | comm-menu     | Tab 1/4   | Bluetooth settings                   |
+| Movie | comm-menu     | Tab 1/4   | Camera name                          |
+| Movie | comm-menu     | Tab 1/4   | Error details                        |
+| Movie | comm-menu     | Tab 1/4   | MAC address                          |
+| Movie | comm-menu     | Tab 2/4   | Transfer images to FTP server        |
+| Movie | comm-menu     | Tab 2/4   | Connect to EOS Utility               |
+| Movie | comm-menu     | Tab 2/4   | Upload to image.canon                |
+| Movie | comm-menu     | Tab 2/4   | Sync time between cameras            |
+| Movie | comm-menu     | Tab 2/4   | Connect to smartphoone(tablet)       |
+| Movie | comm-menu     | Tab 2/4   | Live streaming                       |
+| Movie | comm-menu     | Tab 2/4   | Connect to Wireless Remote           |
+| Movie | comm-menu     | Tab 3/4   | Xamera Control API                   |
+| Movie | comm-menu     | Tab 4/4   | GPS settings                         |
+| Movie | comm-menu     | Tab 4/4   | Choose USB connection app            |
+| Movie | comm-menu     | Tab 4/4   | Save/load comm. settings on card     |
+| Movie | comm-menu     | Tab 4/4   | Reset communication settings         |
+| Movie | setup-menu    | Tab 1/6   | Record func+card/folder sel.         |
+| Movie | setup-menu    | Tab 1/6   | File numbering                       |
+| Movie | setup-menu    | Tab 1/6   | Clip Number                          |
+| Movie | setup-menu    | Tab 1/6   | File name                            |
+| Movie | setup-menu    | Tab 1/6   | Format card                          |
+| Movie | setup-menu    | Tab 1/6   | Auto rotate                          |
+| Movie | setup-menu    | Tab 1/6   | Add movie rotate info                |
+| Movie | setup-menu    | Tab 2/6   | Date/Time/Zone                       |
+| Movie | setup-menu    | Tab 2/6   | Language                             |
+| Movie | setup-menu    | Tab 2/6   | System frequency                     |
+| Movie | setup-menu    | Tab 2/6   | Help text size                       |
+| Movie | setup-menu    | Tab 2/6   | Beep                                 |
+| Movie | setup-menu    | Tab 2/6   | Volume                               |
+| Movie | setup-menu    | Tab 2/6   | Audio monitor                        |
+| Movie | setup-menu    | Tab 3/6   | Screen brightness                    |
+| Movie | setup-menu    | Tab 3/6   | Viewfinder brightness                |
+| Movie | setup-menu    | Tab 3/6   | Screen/viewfinder color tone         |
+| Movie | setup-menu    | Tab 3/6   | Fine-tune VF color tone              |
+| Movie | setup-menu    | Tab 3/6   | Screen/viewfinder display            |
+| Movie | setup-menu    | Tab 3/6   | UI magnification                     |
+| Movie | setup-menu    | Tab 3/6   | HDMI resolution                      |
+| Movie | setup-menu    | Tab 4/6   | Shutter at shutdown                  |
+| Movie | setup-menu    | Tab 4/6   | Sensor cleaning                      |
+| Movie | setup-menu    | Tab 4/6   | Manage password                      |
+| Movie | setup-menu    | Tab 4/6   | Power saving                         |
+| Movie | setup-menu    | Tab 5/6   | Reset camera                         |
+| Movie | setup-menu    | Tab 5/6   | Custom shooting mode (C1-C3)         |
+| Movie | setup-menu    | Tab 5/6   | Save/load cam settings on card       |
+| Movie | setup-menu    | Tab 6/6   | Battery info.                        |
+| Movie | setup-menu    | Tab 6/6   | Copyright information                |
+| Movie | setup-menu    | Tab 6/6   | Show log                             |
+| Movie | setup-menu    | Tab 6/6   | Manual/software URL                  |
+| Movie | setup-menu    | Tab 6/6   | Certification Logo Display           |
+| Movie | setup-menu    | Tab 6/6   | Firmware                             |
+| Movie | control-menu  | Tab 1/4   | Customize buttons for shooting       |
+| Movie | control-menu  | Tab 1/4   | Shutter btn function for movie       |
+| Movie | control-menu  | Tab 1/4   | Customize dials/control ring         |
+| Movie | control-menu  | Tab 1/4   | Dials direction to set Tv/Av         |
+| Movie | control-menu  | Tab 1/4   | Control ring direction to set Tv/Av  |
+| Movie | control-menu  | Tab 1/4   | Switch Main dial / Quick control 2 wh|
+| Movie | control-menu  | Tab 1/4   | Multi function lock                  |
+| Movie | control-menu  | Tab 2/4   | Touch & drag AF settings             |
+| Movie | control-menu  | Tab 2/4   | AF area selection control            |
+| Movie | control-menu  | Tab 2/4   | sensitivity- AF pt select            |
+| Movie | control-menu  | Tab 2/4   | Focus/control ring                   |
+| Movie | control-menu  | Tab 2/4   | Focus ring rotation                  |
+| Movie | control-menu  | Tab 2/4   | RF lens MF focus ring sensitivity    |
+| Movie | control-menu  | Tab 3/4   | Customize buttons for playback       |
+| Movie | control-menu  | Tab 3/4   | Image jump with main dial            |
+| Movie | control-menu  | Tab 3/4   | Img jump v/Hold: Record memo button +|
+| Movie | control-menu  | Tab 3/4   | Switch Main dial / Quick control 2 du|
+| Movie | control-menu  | Tab 4/4   | Touch control                        |
+| Movie | control-menu  | Tab 4/4   | Clear all customized controls        |
+| Movie | custom-menu   | Tab 1/4   | Restrict shooting modes              |
+| Movie | custom-menu   | Tab 1/4   | Exposure level increments            |
+| Movie | custom-menu   | Tab 1/4   | ISO speed setting increments         |
+| Movie | custom-menu   | Tab 1/4   | Speed from metering/ISO Auto         |
+| Movie | custom-menu   | Tab 1/4   | Bracketing auto cancel               |
+| Movie | custom-menu   | Tab 1/4   | Bracketing sequence                  |
+| Movie | custom-menu   | Tab 1/4   | Number of bracketed shots            |
+| Movie | custom-menu   | Tab 2/4   | Safety shift                         |
+| Movie | custom-menu   | Tab 2/4   | Same expo. for new aperture          |
+| Movie | custom-menu   | Tab 2/4   | AE lock meter. mode after focus      |
+| Movie | custom-menu   | Tab 2/4   | Set shutter speed range              |
+| Movie | custom-menu   | Tab 2/4   | Set aperture range                   |
+| Movie | custom-menu   | Tab 2/4   | AE Microadjustment                   |
+| Movie | custom-menu   | Tab 2/4   | FE Microadjustment                   |
+| Movie | custom-menu   | Tab 3/4   | Continuous shooting speed            |
+| Movie | custom-menu   | Tab 3/4   | Limit continuous shot count          |
+| Movie | custom-menu   | Tab 4/4   | Add cropping information             |
+| Movie | custom-menu   | Tab 4/4   | Default Erase option                 |
+| Movie | custom-menu   | Tab 4/4   | Av setting without lens              |
+| Movie | custom-menu   | Tab 4/4   | Release shutter w/o lens             |
+| Movie | custom-menu   | Tab 4/4   | Retract lens on power off            |
+| Movie | custom-menu   | Tab 4/4   | Add IPTC information                 |
+| Movie | custom-menu   | Tab 4/4   | Clear all Custom Func. (C.Fn)        |
+| Movie | star-menu     | Tab 1/1   | Add My Menu Tab                      |
+| Movie | star-menu     | Tab 1/1   | Delete all My Menu tabs              |
+| Movie | star-menu     | Tab 1/1   | Delete all items                     |
+| Movie | star-menu     | Tab 1/1   | Menu display                         |

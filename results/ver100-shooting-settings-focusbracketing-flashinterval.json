@@ -1,0 +1,8 @@
+{
+  "value": 0,
+  "ability": {
+    "min": 0,
+    "max": 9,
+    "step": 1
+  }
+}

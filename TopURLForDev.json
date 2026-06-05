@@ -1,0 +1,954 @@
+{
+  "ver100": [
+    {
+      "path": "/ccapi/ver100/deviceinformation",
+      "get": true,
+      "post": false,
+      "put": false,
+      "delete": false
+    },
+    {
+      "path": "/ccapi/ver100/devicestatus/battery",
+      "get": true,
+      "post": false,
+      "put": false,
+      "delete": false
+    },
+    {
+      "path": "/ccapi/ver100/devicestatus/lens",
+      "get": true,
+      "post": false,
+      "put": false,
+      "delete": false
+    },
+    {
+      "path": "/ccapi/ver100/devicestatus/temperature",
+      "get": true,
+      "post": false,
+      "put": false,
+      "delete": false
+    },
+    {
+      "path": "/ccapi/ver100/functions/ssl/servercert/commonname",
+      "get": true,
+      "post": false,
+      "put": true,
+      "delete": true
+    },
+    {
+      "path": "/ccapi/ver100/functions/ssl/cacert",
+      "get": true,
+      "post": false,
+      "put": false,
+      "delete": false
+    },
+    {
+      "path": "/ccapi/ver100/functions/cors/corssetting",
+      "get": true,
+      "post": false,
+      "put": true,
+      "delete": false
+    },
+    {
+      "path": "/ccapi/ver100/functions/cors/origin",
+      "get": true,
+      "post": false,
+      "put": true,
+      "delete": true
+    },
+    {
+      "path": "/ccapi/ver100/functions/datetime",
+      "get": true,
+      "post": false,
+      "put": true,
+      "delete": false
+    },
+    {
+      "path": "/ccapi/ver100/functions/cardformat",
+      "get": false,
+      "post": true,
+      "put": false,
+      "delete": false
+    },
+    {
+      "path": "/ccapi/ver100/functions/sensorcleaning",
+      "get": false,
+      "post": true,
+      "put": false,
+      "delete": false
+    },
+    {
+      "path": "/ccapi/ver100/functions/beep",
+      "get": true,
+      "post": false,
+      "put": true,
+      "delete": false
+    },
+    {
+      "path": "/ccapi/ver100/functions/displayoff",
+      "get": true,
+      "post": false,
+      "put": true,
+      "delete": false
+    },
+    {
+      "path": "/ccapi/ver100/functions/autopoweroff",
+      "get": true,
+      "post": false,
+      "put": true,
+      "delete": false
+    },
+    {
+      "path": "/ccapi/ver100/functions/connectsetting",
+      "get": true,
+      "post": false,
+      "put": true,
+      "delete": true
+    },
+    {
+      "path": "/ccapi/ver100/functions/fanmode",
+      "get": true,
+      "post": false,
+      "put": true,
+      "delete": false
+    },
+    {
+      "path": "/ccapi/ver100/functions/fanspeed",
+      "get": true,
+      "post": false,
+      "put": true,
+      "delete": false
+    },
+    {
+      "path": "/ccapi/ver100/shooting/control/shutterbutton",
+      "get": false,
+      "post": true,
+      "put": false,
+      "delete": false
+    },
+    {
+      "path": "/ccapi/ver100/shooting/control/shutterbutton/manual",
+      "get": false,
+      "post": true,
+      "put": false,
+      "delete": false
+    },
+    {
+      "path": "/ccapi/ver100/shooting/control/moviemode",
+      "get": true,
+      "post": true,
+      "put": false,
+      "delete": false
+    },
+    {
+      "path": "/ccapi/ver100/shooting/control/recbutton",
+      "get": false,
+      "post": true,
+      "put": false,
+      "delete": false
+    },
+    {
+      "path": "/ccapi/ver100/shooting/control/drivefocus",
+      "get": false,
+      "post": true,
+      "put": false,
+      "delete": false
+    },
+    {
+      "path": "/ccapi/ver100/shooting/control/af",
+      "get": false,
+      "post": true,
+      "put": false,
+      "delete": false
+    },
+    {
+      "path": "/ccapi/ver100/shooting/settings",
+      "get": true,
+      "post": false,
+      "put": false,
+      "delete": false
+    },
+    {
+      "path": "/ccapi/ver100/shooting/settings/shootingmode",
+      "get": true,
+      "post": false,
+      "put": true,
+      "delete": false
+    },
+    {
+      "path": "/ccapi/ver100/shooting/settings/av",
+      "get": true,
+      "post": false,
+      "put": true,
+      "delete": false
+    },
+    {
+      "path": "/ccapi/ver100/shooting/settings/tv",
+      "get": true,
+      "post": false,
+      "put": true,
+      "delete": false
+    },
+    {
+      "path": "/ccapi/ver100/shooting/settings/iso",
+      "get": true,
+      "post": false,
+      "put": true,
+      "delete": false
+    },
+    {
+      "path": "/ccapi/ver100/shooting/settings/exposure",
+      "get": true,
+      "post": false,
+      "put": true,
+      "delete": false
+    },
+    {
+      "path": "/ccapi/ver100/shooting/settings/wb",
+      "get": true,
+      "post": false,
+      "put": true,
+      "delete": false
+    },
+    {
+      "path": "/ccapi/ver100/shooting/settings/colortemperature",
+      "get": true,
+      "post": false,
+      "put": true,
+      "delete": false
+    },
+    {
+      "path": "/ccapi/ver100/shooting/settings/colortemperature2",
+      "get": true,
+      "post": false,
+      "put": true,
+      "delete": false
+    },
+    {
+      "path": "/ccapi/ver100/shooting/settings/colortemperature3",
+      "get": true,
+      "post": false,
+      "put": true,
+      "delete": false
+    },
+    {
+      "path": "/ccapi/ver100/shooting/settings/colortemperature4",
+      "get": true,
+      "post": false,
+      "put": true,
+      "delete": false
+    },
+    {
+      "path": "/ccapi/ver100/shooting/settings/afoperation",
+      "get": true,
+      "post": false,
+      "put": true,
+      "delete": false
+    },
+    {
+      "path": "/ccapi/ver100/shooting/settings/afmethod",
+      "get": true,
+      "post": false,
+      "put": true,
+      "delete": false
+    },
+    {
+      "path": "/ccapi/ver100/shooting/settings/stillimageaspectratio",
+      "get": true,
+      "post": false,
+      "put": true,
+      "delete": false
+    },
+    {
+      "path": "/ccapi/ver100/shooting/settings/flash",
+      "get": true,
+      "post": false,
+      "put": true,
+      "delete": false
+    },
+    {
+      "path": "/ccapi/ver100/shooting/settings/metering",
+      "get": true,
+      "post": false,
+      "put": true,
+      "delete": false
+    },
+    {
+      "path": "/ccapi/ver100/shooting/settings/drive",
+      "get": true,
+      "post": false,
+      "put": true,
+      "delete": false
+    },
+    {
+      "path": "/ccapi/ver100/shooting/settings/aeb",
+      "get": true,
+      "post": false,
+      "put": true,
+      "delete": false
+    },
+    {
+      "path": "/ccapi/ver100/shooting/settings/wbshift",
+      "get": true,
+      "post": false,
+      "put": true,
+      "delete": false
+    },
+    {
+      "path": "/ccapi/ver100/shooting/settings/wbbracket",
+      "get": true,
+      "post": false,
+      "put": true,
+      "delete": false
+    },
+    {
+      "path": "/ccapi/ver100/shooting/settings/colorspace",
+      "get": true,
+      "post": false,
+      "put": true,
+      "delete": false
+    },
+    {
+      "path": "/ccapi/ver100/shooting/settings/picturestyle",
+      "get": true,
+      "post": false,
+      "put": true,
+      "delete": false
+    },
+    {
+      "path": "/ccapi/ver100/shooting/settings/picturestyle/auto",
+      "get": true,
+      "post": false,
+      "put": true,
+      "delete": true
+    },
+    {
+      "path": "/ccapi/ver100/shooting/settings/picturestyle/standard",
+      "get": true,
+      "post": false,
+      "put": true,
+      "delete": true
+    },
+    {
+      "path": "/ccapi/ver100/shooting/settings/picturestyle/portrait",
+      "get": true,
+      "post": false,
+      "put": true,
+      "delete": true
+    },
+    {
+      "path": "/ccapi/ver100/shooting/settings/picturestyle/landscape",
+      "get": true,
+      "post": false,
+      "put": true,
+      "delete": true
+    },
+    {
+      "path": "/ccapi/ver100/shooting/settings/picturestyle/finedetail",
+      "get": true,
+      "post": false,
+      "put": true,
+      "delete": true
+    },
+    {
+      "path": "/ccapi/ver100/shooting/settings/picturestyle/neutral",
+      "get": true,
+      "post": false,
+      "put": true,
+      "delete": true
+    },
+    {
+      "path": "/ccapi/ver100/shooting/settings/picturestyle/faithful",
+      "get": true,
+      "post": false,
+      "put": true,
+      "delete": true
+    },
+    {
+      "path": "/ccapi/ver100/shooting/settings/picturestyle/monochrome",
+      "get": true,
+      "post": false,
+      "put": true,
+      "delete": true
+    },
+    {
+      "path": "/ccapi/ver100/shooting/settings/picturestyle/userdef1",
+      "get": true,
+      "post": false,
+      "put": true,
+      "delete": true
+    },
+    {
+      "path": "/ccapi/ver100/shooting/settings/picturestyle/userdef2",
+      "get": true,
+      "post": false,
+      "put": true,
+      "delete": true
+    },
+    {
+      "path": "/ccapi/ver100/shooting/settings/picturestyle/userdef3",
+      "get": true,
+      "post": false,
+      "put": true,
+      "delete": true
+    },
+    {
+      "path": "/ccapi/ver100/shooting/settings/picturestyle/userdef1/basepicturestyle",
+      "get": true,
+      "post": false,
+      "put": true,
+      "delete": false
+    },
+    {
+      "path": "/ccapi/ver100/shooting/settings/picturestyle/userdef2/basepicturestyle",
+      "get": true,
+      "post": false,
+      "put": true,
+      "delete": false
+    },
+    {
+      "path": "/ccapi/ver100/shooting/settings/picturestyle/userdef3/basepicturestyle",
+      "get": true,
+      "post": false,
+      "put": true,
+      "delete": false
+    },
+    {
+      "path": "/ccapi/ver100/shooting/settings/focusbracketing",
+      "get": true,
+      "post": false,
+      "put": true,
+      "delete": false
+    },
+    {
+      "path": "/ccapi/ver100/shooting/settings/focusbracketing/numberofshots",
+      "get": true,
+      "post": false,
+      "put": true,
+      "delete": false
+    },
+    {
+      "path": "/ccapi/ver100/shooting/settings/focusbracketing/focusincrement",
+      "get": true,
+      "post": false,
+      "put": true,
+      "delete": false
+    },
+    {
+      "path": "/ccapi/ver100/shooting/settings/focusbracketing/exposuresmoothing",
+      "get": true,
+      "post": false,
+      "put": true,
+      "delete": false
+    },
+    {
+      "path": "/ccapi/ver100/shooting/settings/focusbracketing/depthcomposite",
+      "get": true,
+      "post": false,
+      "put": true,
+      "delete": false
+    },
+    {
+      "path": "/ccapi/ver100/shooting/settings/focusbracketing/cropdepthcomp",
+      "get": true,
+      "post": false,
+      "put": true,
+      "delete": false
+    },
+    {
+      "path": "/ccapi/ver100/shooting/settings/focusbracketing/flashinterval",
+      "get": true,
+      "post": false,
+      "put": true,
+      "delete": false
+    },
+    {
+      "path": "/ccapi/ver100/shooting/settings/moviequality",
+      "get": true,
+      "post": false,
+      "put": true,
+      "delete": false
+    },
+    {
+      "path": "/ccapi/ver100/shooting/settings/soundrecording/mode/intmic",
+      "get": true,
+      "post": false,
+      "put": true,
+      "delete": false
+    },
+    {
+      "path": "/ccapi/ver100/shooting/settings/soundrecording/mode/extmic",
+      "get": true,
+      "post": false,
+      "put": true,
+      "delete": false
+    },
+    {
+      "path": "/ccapi/ver100/shooting/settings/soundrecording/mode/acc",
+      "get": true,
+      "post": false,
+      "put": true,
+      "delete": false
+    },
+    {
+      "path": "/ccapi/ver100/shooting/settings/soundrecording/level/intmic",
+      "get": true,
+      "post": false,
+      "put": true,
+      "delete": false
+    },
+    {
+      "path": "/ccapi/ver100/shooting/settings/soundrecording/level/extmic",
+      "get": true,
+      "post": false,
+      "put": true,
+      "delete": false
+    },
+    {
+      "path": "/ccapi/ver100/shooting/settings/soundrecording/level/acc",
+      "get": true,
+      "post": false,
+      "put": true,
+      "delete": false
+    },
+    {
+      "path": "/ccapi/ver100/shooting/settings/soundrecording/windfilter/intmic",
+      "get": true,
+      "post": false,
+      "put": true,
+      "delete": false
+    },
+    {
+      "path": "/ccapi/ver100/shooting/settings/soundrecording/windfilter/extmic",
+      "get": true,
+      "post": false,
+      "put": true,
+      "delete": false
+    },
+    {
+      "path": "/ccapi/ver100/shooting/settings/soundrecording/windfilter/acc",
+      "get": true,
+      "post": false,
+      "put": true,
+      "delete": false
+    },
+    {
+      "path": "/ccapi/ver100/shooting/settings/soundrecording/attenuator/intmic",
+      "get": true,
+      "post": false,
+      "put": true,
+      "delete": false
+    },
+    {
+      "path": "/ccapi/ver100/shooting/settings/soundrecording/attenuator/extmic",
+      "get": true,
+      "post": false,
+      "put": true,
+      "delete": false
+    },
+    {
+      "path": "/ccapi/ver100/shooting/settings/soundrecording/attenuator/acc",
+      "get": true,
+      "post": false,
+      "put": true,
+      "delete": false
+    },
+    {
+      "path": "/ccapi/ver100/shooting/information/recordable",
+      "get": true,
+      "post": false,
+      "put": false,
+      "delete": false
+    },
+    {
+      "path": "/ccapi/ver100/shooting/liveview",
+      "get": false,
+      "post": true,
+      "put": false,
+      "delete": false
+    },
+    {
+      "path": "/ccapi/ver100/shooting/liveview/flip",
+      "get": true,
+      "post": false,
+      "put": false,
+      "delete": false
+    },
+    {
+      "path": "/ccapi/ver100/shooting/liveview/flipdetail",
+      "get": true,
+      "post": false,
+      "put": false,
+      "delete": false
+    },
+    {
+      "path": "/ccapi/ver100/shooting/liveview/scroll",
+      "get": true,
+      "post": false,
+      "put": false,
+      "delete": true
+    },
+    {
+      "path": "/ccapi/ver100/shooting/liveview/scrolldetail",
+      "get": true,
+      "post": false,
+      "put": false,
+      "delete": true
+    },
+    {
+      "path": "/ccapi/ver100/shooting/liveview/multipart",
+      "get": true,
+      "post": false,
+      "put": false,
+      "delete": true
+    },
+    {
+      "path": "/ccapi/ver100/shooting/liveview/rtp",
+      "get": true,
+      "post": true,
+      "put": false,
+      "delete": false
+    },
+    {
+      "path": "/ccapi/ver100/shooting/liveview/rtpsessiondesc",
+      "get": true,
+      "post": false,
+      "put": false,
+      "delete": false
+    },
+    {
+      "path": "/ccapi/ver100/shooting/liveview/angleinformation",
+      "get": false,
+      "post": true,
+      "put": false,
+      "delete": false
+    },
+    {
+      "path": "/ccapi/ver100/shooting/liveview/afframeposition",
+      "get": false,
+      "post": false,
+      "put": true,
+      "delete": false
+    },
+    {
+      "path": "/ccapi/ver100/event/monitoring",
+      "get": true,
+      "post": false,
+      "put": false,
+      "delete": true
+    },
+    {
+      "path": "/ccapi/ver100/functions/cardselection/stillimage",
+      "get": true,
+      "post": false,
+      "put": true,
+      "delete": false
+    },
+    {
+      "path": "/ccapi/ver100/functions/cardselection/movie",
+      "get": true,
+      "post": false,
+      "put": true,
+      "delete": false
+    },
+    {
+      "path": "/ccapi/ver100/functions/recordfunctions/separate",
+      "get": true,
+      "post": false,
+      "put": true,
+      "delete": false
+    },
+    {
+      "path": "/ccapi/ver100/functions/recordfunctions/stillimage",
+      "get": true,
+      "post": false,
+      "put": true,
+      "delete": false
+    },
+    {
+      "path": "/ccapi/ver100/functions/recordfunctions/movie",
+      "get": true,
+      "post": false,
+      "put": true,
+      "delete": false
+    },
+    {
+      "path": "/ccapi/ver100/shooting/control/powerzoom",
+      "get": true,
+      "post": true,
+      "put": false,
+      "delete": false
+    },
+    {
+      "path": "/ccapi/ver100/shooting/settings/powerzoom",
+      "get": true,
+      "post": false,
+      "put": true,
+      "delete": false
+    },
+    {
+      "path": "/ccapi/ver100/devicestatus/powerzoomstatus",
+      "get": true,
+      "post": false,
+      "put": false,
+      "delete": false
+    },
+    {
+      "path": "/ccapi/ver100/functions/reboot",
+      "get": false,
+      "post": true,
+      "put": false,
+      "delete": false
+    },
+    {
+      "path": "/ccapi/ver100/functions/ftp/connectionnum",
+      "get": true,
+      "post": false,
+      "put": true,
+      "delete": false
+    }
+  ],
+  "ver110": [
+    {
+      "path": "/ccapi/ver110/devicestatus/storage",
+      "get": true,
+      "post": false,
+      "put": false,
+      "delete": false
+    },
+    {
+      "path": "/ccapi/ver110/devicestatus/currentstorage",
+      "get": true,
+      "post": false,
+      "put": false,
+      "delete": false
+    },
+    {
+      "path": "/ccapi/ver110/devicestatus/currentdirectory",
+      "get": true,
+      "post": false,
+      "put": false,
+      "delete": false
+    },
+    {
+      "path": "/ccapi/ver110/devicestatus/batterylist",
+      "get": true,
+      "post": false,
+      "put": false,
+      "delete": false
+    },
+    {
+      "path": "/ccapi/ver110/functions/networkconnection",
+      "get": false,
+      "post": true,
+      "put": false,
+      "delete": false
+    },
+    {
+      "path": "/ccapi/ver110/shooting/settings",
+      "get": true,
+      "post": false,
+      "put": false,
+      "delete": false
+    },
+    {
+      "path": "/ccapi/ver110/shooting/settings/lvzoom",
+      "get": true,
+      "post": false,
+      "put": true,
+      "delete": false
+    },
+    {
+      "path": "/ccapi/ver110/shooting/settings/stillimagequality",
+      "get": true,
+      "post": false,
+      "put": true,
+      "delete": false
+    },
+    {
+      "path": "/ccapi/ver110/shooting/settings/stillimagecompression/large",
+      "get": true,
+      "post": false,
+      "put": true,
+      "delete": false
+    },
+    {
+      "path": "/ccapi/ver110/shooting/settings/stillimagecompression/medium",
+      "get": true,
+      "post": false,
+      "put": true,
+      "delete": false
+    },
+    {
+      "path": "/ccapi/ver110/shooting/settings/stillimagecompression/small1",
+      "get": true,
+      "post": false,
+      "put": true,
+      "delete": false
+    },
+    {
+      "path": "/ccapi/ver110/shooting/settings/stillimagecompression/small2",
+      "get": true,
+      "post": false,
+      "put": true,
+      "delete": false
+    },
+    {
+      "path": "/ccapi/ver110/shooting/settings/hdr",
+      "get": true,
+      "post": false,
+      "put": true,
+      "delete": false
+    },
+    {
+      "path": "/ccapi/ver110/shooting/settings/soundrecording",
+      "get": true,
+      "post": false,
+      "put": true,
+      "delete": false
+    },
+    {
+      "path": "/ccapi/ver110/shooting/settings/shuttermode",
+      "get": true,
+      "post": false,
+      "put": true,
+      "delete": false
+    },
+    {
+      "path": "/ccapi/ver110/shooting/settings/trackingsetting",
+      "get": true,
+      "post": false,
+      "put": true,
+      "delete": false
+    },
+    {
+      "path": "/ccapi/ver110/shooting/settings/highframerate",
+      "get": true,
+      "post": false,
+      "put": true,
+      "delete": false
+    },
+    {
+      "path": "/ccapi/ver110/shooting/liveview/clickwb",
+      "get": false,
+      "post": true,
+      "put": false,
+      "delete": false
+    },
+    {
+      "path": "/ccapi/ver110/event/polling",
+      "get": true,
+      "post": false,
+      "put": false,
+      "delete": true
+    },
+    {
+      "path": "/ccapi/ver110/customfunction/exposureincrements/av",
+      "get": true,
+      "post": false,
+      "put": false,
+      "delete": false
+    },
+    {
+      "path": "/ccapi/ver110/customfunction/exposureincrements/tv",
+      "get": true,
+      "post": false,
+      "put": false,
+      "delete": false
+    },
+    {
+      "path": "/ccapi/ver110/customfunction/exposureincrements/exposure",
+      "get": true,
+      "post": false,
+      "put": false,
+      "delete": false
+    },
+    {
+      "path": "/ccapi/ver110/customfunction/exposureincrements/flashexposure",
+      "get": true,
+      "post": false,
+      "put": false,
+      "delete": false
+    },
+    {
+      "path": "/ccapi/ver110/customfunction/isoincrements",
+      "get": true,
+      "post": false,
+      "put": false,
+      "delete": false
+    },
+    {
+      "path": "/ccapi/ver110/shooting/control/flickerdetection",
+      "get": false,
+      "post": true,
+      "put": false,
+      "delete": false
+    },
+    {
+      "path": "/ccapi/ver110/shooting/settings/antiflickershoot",
+      "get": true,
+      "post": false,
+      "put": true,
+      "delete": false
+    },
+    {
+      "path": "/ccapi/ver110/shooting/control/hfflickerdetection",
+      "get": false,
+      "post": true,
+      "put": false,
+      "delete": false
+    },
+    {
+      "path": "/ccapi/ver110/shooting/settings/hfantiflickershoot",
+      "get": true,
+      "post": false,
+      "put": true,
+      "delete": false
+    },
+    {
+      "path": "/ccapi/ver110/shooting/control/hfflickertv",
+      "get": false,
+      "post": true,
+      "put": false,
+      "delete": false
+    },
+    {
+      "path": "/ccapi/ver110/shooting/settings/hfflickertv",
+      "get": true,
+      "post": false,
+      "put": true,
+      "delete": false
+    },
+    {
+      "path": "/ccapi/ver110/shooting/settings/moviecropping",
+      "get": true,
+      "post": false,
+      "put": true,
+      "delete": false
+    },
+    {
+      "path": "/ccapi/ver110/shooting/settings/movieformat",
+      "get": true,
+      "post": false,
+      "put": true,
+      "delete": false
+    },
+    {
+      "path": "/ccapi/ver100/shooting/liveview/framerate",
+      "get": true,
+      "post": false,
+      "put": true,
+      "delete": false
+    }
+  ],
+  "ver120": [],
+  "ver140": [
+    {
+      "path": "/ccapi/ver140/contents",
+      "get": true,
+      "post": false,
+      "put": true,
+      "delete": true
+    }
+  ]
+}

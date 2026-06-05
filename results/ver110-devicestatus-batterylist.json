@@ -1,0 +1,11 @@
+{
+  "batterylist": [
+    {
+      "position": "camera",
+      "kind": "battery",
+      "name": "LP-E6P",
+      "quality": "normal",
+      "level": "61"
+    }
+  ]
+}

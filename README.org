@@ -1,0 +1,55 @@
+#+title: Canon CCAPI Project
+
+This is a project that I started and currently have stopped work on
+it.  I created this repo so that others might find what I did useful
+but I doubt that will happen.  Note that the names of the files very
+often have nothing to do with what they do.  Here are the files:
+
+  * custom.el - At one point I was trying to modify Org mode because I
+    needed more versatility than what it offered and I also bumped
+    into existing Emacs code that I didn't fully understand so in any
+    case, this file contains some random scraps of Emacs Lisp code.
+
+  * dump-modes.sh - A script that cycles through the available shoot
+    modes such as Fv, Tv, C1, etc dumps out flat list of setting and
+    value for everything in ccapi/{VERSION}/shooting/settings.  A diff
+    or a comm between these files will tell you, for example, how C1
+    differs from C3.  It was this output that clued me in that I was
+    barking up the wrong tree.  On my camera, there were significant
+    differences between C1 and C3 in the camera but the text output
+    shows only very few.  As detail in the last entry of hours.org,
+    the Min. shooting spd isn't represented in the API and that is
+    just one of countless other settings.  None of the customizable
+    button settings.
+
+  * fumble.sh - This script runs through all the APIs that have a GET
+    function and puts the output into the results directory.
+
+  * hours.org - This has notes I created while working on the project
+    along with a time log.  I would look at this first to get an idea
+    of why I gave up.
+
+  * job.sh - When executed from inside result, it produces a list
+    (which happens to be just one) of the
+    ccapi/{VERSION}/shooting-settings/{CMD} APIs that do not have a
+    matching entry in the GET of \*/shooting/settings.  The result is
+    just hfflickertv for my camera.
+
+  * mob.sh - This produces a list of entries in the GET output of
+    ccapi/{VERSION}/shooting/settings that do not have a matching API.
+    This is kind of the opposite of job.sh.
+
+
+  * results - The directory where the output of fumble.sh goes
+
+  * temp.out - Actually the main output of my experimentation.  It has
+    various lists as well as a start of trying to match up API calls
+    to R5 Mark II version 1.3 menu items.  I didn't get very far on
+    this because the API is woefully lacking.
+
+  * top-get-false.sh - This gets the list of APIs that do not have a
+    GET function.
+
+  * TopURLForDev.json - One sample of the output from
+    ccapi/ver100/topurlfordev for my camera.
+    

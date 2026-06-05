@@ -1,0 +1,9 @@
+{
+  "value": "standard",
+  "ability": [
+    "standard",
+    "rec_to_multiple",
+    "rec_separately",
+    "auto_switch_card"
+  ]
+}

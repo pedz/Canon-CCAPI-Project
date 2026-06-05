@@ -1,0 +1,11 @@
+{
+  "status": false,
+  "sw": "none",
+  "moving": false,
+  "location": "none",
+  "equip": false,
+  "battery": false,
+  "lock": false,
+  "limit": false,
+  "temperature": "none"
+}

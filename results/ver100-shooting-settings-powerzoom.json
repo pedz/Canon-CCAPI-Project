@@ -1,0 +1,17 @@
+{
+  "value": {
+    "speed": "fast",
+    "level": 0
+  },
+  "speed": [
+    "slow",
+    "fast"
+  ],
+  "ability": {
+    "level": {
+      "min": 1,
+      "max": 15,
+      "step": 1
+    }
+  }
+}

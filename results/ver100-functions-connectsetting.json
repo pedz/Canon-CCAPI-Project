@@ -1,0 +1,17 @@
+{
+  "lantype": "wifi",
+  "ssid": "Poop",
+  "method": "infrastructure",
+  "channel": "",
+  "authentication": "wpawpa2wpa3personal",
+  "password": "********",
+  "ipv4_ipaddressset": "auto",
+  "ipv4_ipaddress": "",
+  "ipv4_subnetmask": "",
+  "ipv4_gateway": "",
+  "ipv6_useipv6": "disable",
+  "ipv6_manual_setting": "",
+  "ipv6_manual_address": "",
+  "ipv6_prefixlength": "",
+  "ipv6_gateway": ""
+}

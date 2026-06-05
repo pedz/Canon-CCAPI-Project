@@ -1,0 +1,7 @@
+{
+  "value": "disable",
+  "ability": [
+    "disable",
+    "enable"
+  ]
+}

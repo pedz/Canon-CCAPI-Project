@@ -1,0 +1,20 @@
+{
+  "value": {
+    "raw": "craw",
+    "jpeg": "none"
+  },
+  "ability": {
+    "raw": [
+      "none",
+      "raw",
+      "craw"
+    ],
+    "jpeg": [
+      "none",
+      "large",
+      "medium",
+      "small1",
+      "small2"
+    ]
+  }
+}

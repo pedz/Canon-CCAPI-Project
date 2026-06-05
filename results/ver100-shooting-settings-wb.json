@@ -1,0 +1,22 @@
+{
+  "value": "daylight",
+  "ability": [
+    "auto",
+    "awbwhite",
+    "daylight",
+    "shade",
+    "cloudy",
+    "tungsten",
+    "whitefluorescent",
+    "flash",
+    "colortemp",
+    "colortemp2",
+    "colortemp3",
+    "colortemp4",
+    "custom",
+    "custom2",
+    "custom3",
+    "custom4",
+    "custom5"
+  ]
+}

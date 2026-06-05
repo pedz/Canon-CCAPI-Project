@@ -1,0 +1,44 @@
+{
+  "value": {
+    "basepicturestyle": "standard",
+    "sharpness_strength": 4,
+    "sharpness_fineness": 2,
+    "sharpness_threshold": 3,
+    "contrast": 0,
+    "saturation": 0,
+    "colortone": 0
+  },
+  "ability": {
+    "basepicturestyle": [],
+    "sharpness_strength": {
+      "min": 0,
+      "max": 7,
+      "step": 1
+    },
+    "sharpness_fineness": {
+      "min": 1,
+      "max": 5,
+      "step": 1
+    },
+    "sharpness_threshold": {
+      "min": 1,
+      "max": 5,
+      "step": 1
+    },
+    "contrast": {
+      "min": -4,
+      "max": 4,
+      "step": 1
+    },
+    "saturation": {
+      "min": -4,
+      "max": 4,
+      "step": 1
+    },
+    "colortone": {
+      "min": -4,
+      "max": 4,
+      "step": 1
+    }
+  }
+}

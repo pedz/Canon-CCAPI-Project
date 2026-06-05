@@ -1,0 +1,78 @@
+aeb: "+0.0"
+afeye: "disable"
+afmethod: "whole_area"
+afoperation: "servo"
+afsubject: "animals"
+autoofftemp: "standard"
+av: "auto"
+colorspace: "adobe_rgb"
+colortemperature: 5400
+colortemperature2: 5200
+colortemperature3: 5200
+colortemperature4: 5200
+drive: "single"
+exposure: "+0.0"
+flash: "on"
+focusbracketing: "disable"
+focusbracketing_cropdepthcomp: "enable"
+focusbracketing_depthcomposite: "disable"
+focusbracketing_exposuresmoothing: "enable"
+focusbracketing_flashinterval: 0
+focusbracketing_focusincrement: 4
+focusbracketing_numberofshots: 150
+frameratereduce: "default"
+imagereview: "off"
+iso: "auto"
+metering: "evaluative"
+moviequality: ""
+picturestyle: "standard"
+picturestyle_auto: colortone: null, contrast: null, saturation: null, sharpness_fineness: null, sharpness_strength: null, sharpness_threshold: null
+picturestyle_faithful: colortone: null, contrast: null, saturation: null, sharpness_fineness: null, sharpness_strength: null, sharpness_threshold: null
+picturestyle_finedetail: colortone: null, contrast: null, saturation: null, sharpness_fineness: null, sharpness_strength: null, sharpness_threshold: null
+picturestyle_landscape: colortone: null, contrast: null, saturation: null, sharpness_fineness: null, sharpness_strength: null, sharpness_threshold: null
+picturestyle_monochrome: contrast: null, filtereffect: null, sharpness_fineness: null, sharpness_strength: null, sharpness_threshold: null, toningeffect: null
+picturestyle_neutral: colortone: null, contrast: null, saturation: null, sharpness_fineness: null, sharpness_strength: null, sharpness_threshold: null
+picturestyle_portrait: colortone: null, contrast: null, saturation: null, sharpness_fineness: null, sharpness_strength: null, sharpness_threshold: null
+picturestyle_standard: colortone: null, contrast: null, saturation: null, sharpness_fineness: null, sharpness_strength: null, sharpness_threshold: null
+picturestyle_userdef1: basepicturestyle: null, colortone: null, contrast: null, saturation: null, sharpness_fineness: null, sharpness_strength: null, sharpness_threshold: null
+picturestyle_userdef1_basepicturestyle: "standard"
+picturestyle_userdef2: basepicturestyle: null, colortone: null, contrast: null, saturation: null, sharpness_fineness: null, sharpness_strength: null, sharpness_threshold: null
+picturestyle_userdef2_basepicturestyle: "standard"
+picturestyle_userdef3: basepicturestyle: null, colortone: null, contrast: null, saturation: null, sharpness_fineness: null, sharpness_strength: null, sharpness_threshold: null
+picturestyle_userdef3_basepicturestyle: "standard"
+powerzoom: level: null, speed: null
+previewaf: "disable"
+shootingmode: "fv"
+silentshutter: "off"
+soundrecording_attenuator_acc: ""
+soundrecording_attenuator_extmic: ""
+soundrecording_attenuator_intmic: ""
+soundrecording_level_acc: null
+soundrecording_level_extmic: null
+soundrecording_level_intmic: null
+soundrecording_mode_acc: ""
+soundrecording_mode_extmic: ""
+soundrecording_mode_intmic: ""
+soundrecording_windfilter_acc: ""
+soundrecording_windfilter_extmic: ""
+soundrecording_windfilter_intmic: ""
+stillimageaspectratio: "3:2"
+tv: "auto"
+wb: "daylight"
+wbbracket: "0"
+wbshift: ba: null, mg: null
+antiflickershoot: "disable"
+hdr: "off"
+hfantiflickershoot: "disable"
+highframerate: "disable"
+lvzoom: "1"
+moviecropping: "disable"
+movieformat: "xfhevcs-ycc422-10bit"
+shuttermode: "electronic"
+soundrecording: ""
+stillimagecompression_large: 8
+stillimagecompression_medium: 8
+stillimagecompression_small1: 8
+stillimagecompression_small2: 8
+stillimagequality: jpeg: null, raw: null
+trackingsetting: "enable"

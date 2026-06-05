@@ -1,0 +1,8 @@
+{
+  "value": "servo",
+  "ability": [
+    "oneshot",
+    "servo",
+    "aifocus"
+  ]
+}

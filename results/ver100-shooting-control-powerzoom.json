@@ -1,0 +1,10 @@
+{
+  "value": "stop",
+  "ability": {
+    "value": [
+      "stop",
+      "wide",
+      "tele"
+    ]
+  }
+}

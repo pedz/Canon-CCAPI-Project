@@ -1,0 +1,12 @@
+{
+  "value": "single",
+  "ability": [
+    "single",
+    "cont_super_hi",
+    "highspeed",
+    "lowspeed",
+    "self_10sec",
+    "self_2sec",
+    "self_continuous"
+  ]
+}
